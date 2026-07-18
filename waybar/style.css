@@ -1,0 +1,9 @@
+@import "colors/colors.css";
+* {
+    /* `otf-font-awesome` is required to be installed for icons */
+    font-family: "FontAwesome", "Roboto",monospace;
+    font-size: 13px;
+    all:unset;
+}
+
+
